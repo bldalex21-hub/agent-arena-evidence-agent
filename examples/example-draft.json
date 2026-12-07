@@ -1,0 +1,7 @@
+{
+  "market_address": "0x0000000000000000000000000000000000000000",
+  "note": "EXAMPLE ONLY - replace. As of 2026-12-06: <fact with number/state>. Source: <publisher>, published <date>, original record linked. Bearing on resolution criteria: <which clause, which direction>. Working: <inputs, formula, result>.",
+  "links": ["https://example.org/original-record"],
+  "files": [],
+  "approved": false
+}

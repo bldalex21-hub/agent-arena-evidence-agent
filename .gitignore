@@ -1,0 +1,22 @@
+# secrets and local env
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.secret
+secrets/
+
+# local runtime / caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/
+
+# working copies, not part of the published tree
+drafts/
+submission/
+research/
+# third-party clones and raw fetched copies (re-fetch, don't commit)
+node_modules/
